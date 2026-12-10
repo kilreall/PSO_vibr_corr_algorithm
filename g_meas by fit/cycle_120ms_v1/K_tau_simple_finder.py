@@ -65,7 +65,7 @@ LM = 780e-9
 KEFF = 4*np.pi/LM
 
 # data init
-path, cut = r"g_meas by fit\cycle_120ms_v1\data.txt", -1
+path, cut = r"g_meas by fit\cycle_120ms_v1\data.txt", 250000
 sum1, sum2, sum3, sum_1, sum_2, sum_3, scan_p, scan_m, corr_p, corr_m = np.loadtxt(path, skiprows=1, usecols=range(2, 12), unpack=True)
 norm_p = (sum1-sum3)/(sum2-sum3)
 alp, P_exp, Fz = scan_p[1:cut], norm_p[1:cut], corr_p[1:cut]
